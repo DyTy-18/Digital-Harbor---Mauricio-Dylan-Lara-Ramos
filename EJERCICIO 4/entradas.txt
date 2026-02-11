@@ -1,0 +1,9 @@
+8
+LaPaz-Oruro 123ABC 20
+LaPaz-Oruro 456DEF 20
+Oruro-Potosi 123ABC 15
+Cochabamba-Sucre 789GHI 25
+Oruro-Potosi 456DEF 15
+LaPaz-Oruro 123ABC 20
+Cochabamba-Sucre 123ABC 25
+SantaCruz-Montero 999ZZZ 30
